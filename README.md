@@ -1,0 +1,2 @@
+# bilgidehammm
+akıl küpü
